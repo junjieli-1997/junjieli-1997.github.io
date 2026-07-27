@@ -1,0 +1,67 @@
+<!-- Custom head content. academicpages includes this on every page. -->
+<style>
+  /* (1) circular author photo.
+     Targets the <img> directly (the class sits on the img in academicpages)
+     AND the wrapper form, and forces a square via object-fit so any
+     aspect ratio renders as a true circle rather than an oval. */
+  img.author__avatar,
+  .author__avatar img {
+    width: 175px !important;
+    height: 175px !important;
+    max-width: 100% !important;
+    border-radius: 50% !important;
+    object-fit: cover !important;
+    object-position: center 25% !important;
+  }
+
+  /* figure-3 style rows: education, service, teaching, awards */
+  .timeline { margin: .4rem 0 1.5rem; }
+  .timeline .t-row {
+    display: grid;
+    grid-template-columns: 132px 1fr;
+    gap: 1rem;
+    padding: .7em 0;
+    border-top: 1px solid #ece7e2;
+  }
+  .timeline .t-row:first-child { border-top: none; }
+  .timeline .t-when {
+    font-size: .8em; font-weight: 600; letter-spacing: .02em;
+    color: #8a2138; padding-top: .18em; white-space: nowrap;
+  }
+  .timeline .t-title { font-weight: 600; }
+  .timeline .t-place { font-style: italic; color: #7a736d; margin-left: .5em; }
+  .timeline .t-meta { font-size: .85em; color: #7a736d; margin-top: .1em; }
+  @media (max-width: 600px) {
+    .timeline .t-row { grid-template-columns: 92px 1fr; gap: .6rem; }
+  }
+
+  /* publication rows, badge-led (matches the reference figure) */
+  .pub-item {
+    display: grid;
+    grid-template-columns: max-content 1fr;
+    gap: .65em;
+    align-items: baseline;
+    padding: .6em 0;
+    border-bottom: 1px solid #f0ece7;
+    line-height: 1.55;
+  }
+  .pub-badge {
+    font-family: "SFMono-Regular", Menlo, Consolas, "Liberation Mono", monospace;
+    font-size: .72em;
+    color: #b0442e;
+    background: #f6ebe7;
+    padding: .2em .5em;
+    border-radius: 4px;
+    white-space: nowrap;
+  }
+  .pub-body { font-size: .95em; }
+  .pub-me { color: #8a2138; font-weight: 600; }             /* your name, highlighted */
+  .pub-title { font-style: italic; }
+  .pub-title-link, .pub-title-link:hover { color: inherit; text-decoration: none; }
+  .pub-title-link:hover .pub-title { text-decoration: underline; }
+  .pub-link { font-size: .85em; white-space: nowrap; }
+  @media (max-width: 600px) {
+    .pub-item { grid-template-columns: 1fr; gap: .3em; }
+    .pub-badge { justify-self: start; }
+  }
+</style>
