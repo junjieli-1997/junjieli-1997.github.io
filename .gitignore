@@ -1,0 +1,17 @@
+# Jekyll build & cache
+_site/
+.sass-cache/
+.jekyll-cache/
+.jekyll-metadata
+.asset-cache/
+
+# Ruby / Bundler
+.bundle/
+vendor/
+*.gem
+
+# Node
+node_modules/
+
+# OS / Editor
+.DS_Store
